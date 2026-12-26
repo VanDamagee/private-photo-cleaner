@@ -3,84 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Private: Photo Cleaner. 100% on-device processing, no data collected.">
-  <meta name="robots" content="index, follow">
-  <title>Private: Photo Cleaner Privacy Policy</title>
+  <title>Lyntless: Private Cleaner Privacy Policy</title>
   <style>
-    :root { color-scheme: light dark; --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --card:#f5f5f7; --line:#d2d2d7; --accent:#0071e3; }
-    @media (prefers-color-scheme: dark) { :root { --bg:#000000; --fg:#f5f5f7; --muted:#a1a1a6; --card:#1c1c1e; --line:#38383a; --accent:#2997ff; } }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue","Segoe UI",sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
-    main { max-width:720px; margin:0 auto; padding:40px 22px 72px; }
-    a { color:var(--accent); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    h1 { font-size:34px; line-height:1.15; letter-spacing:-0.02em; margin:8px 0 12px; }
-    h2 { font-size:21px; line-height:1.25; margin:32px 0 8px; }
-    p, li { font-size:17px; }
-    p, li, dd { color:var(--fg); }
-    .muted { color:var(--muted); }
-    .lead { font-size:19px; color:var(--muted); }
-    .pill { display:inline-block; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:13px; font-weight:600; color:var(--muted); }
-    .card { background:var(--card); border-radius:18px; padding:20px 22px; margin-top:18px; }
-    .card h2 { margin-top:0; }
-    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
-    .links a { display:inline-block; padding:10px 16px; border-radius:12px; background:var(--bg); border:1px solid var(--line); font-weight:600; }
-    nav.top { font-size:15px; margin-bottom:18px; }
-    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
-    code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.92em; }
-    @media (max-width:480px) { h1 { font-size:29px; } main { padding-top:28px; } }
+    :root { color-scheme: dark light; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: #0A0F12;
+      color: #F4F7F8;
+      line-height: 1.6;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+    a { color: #2DD4BF; }
+    h1, h2 { line-height: 1.2; }
+    p, li { color: #D5DEE3; }
+    .muted { color: #9AABD0; }
   </style>
 </head>
 <body>
   <main>
-    <nav class="top"><a href="../">← Private: Photo Cleaner</a></nav>
+    <p><a href="../">Lyntless: Private Cleaner</a></p>
     <h1>Privacy Policy</h1>
     <p class="muted">Effective date: December 22, 2026</p>
-    <p>This Privacy Policy explains how <strong>Private: Photo Cleaner</strong> (bundle identifier <code>com.jordanmorris.clearroll</code>, “the app”) handles information. The app is developed by Jordan Morris, an independent developer.</p>
-    <p><strong>In short: Private: Photo Cleaner collects no data.</strong> Your photos and videos are processed entirely on your iPhone and are never uploaded to us.</p>
+    <p>Lyntless: Private Cleaner (“the app”) is an iPhone photo, storage, and duplicate-contact cleaner. This policy explains what the app does with information on your device.</p>
 
-    <h2>100% on-device processing</h2>
-    <p>Private: Photo Cleaner analyzes your photo library on your iPhone using Apple’s PhotoKit, Vision, and AVFoundation frameworks. Duplicate and similar-photo detection, blur scoring, screenshot review, and HEVC video compression all run locally on your device. The app has no servers and does not operate any cloud backend for media processing.</p>
+    <h2>On-device processing</h2>
+    <p>Lyntless: Private Cleaner analyzes photos and videos on your iPhone. Duplicate detection, blur scoring, screenshot review, and video compression run locally. Duplicate contact matching and merging also run locally. The app does not upload your photo library or contacts to Lyntless: Private Cleaner servers. Lyntless: Private Cleaner does not operate a cloud backend for media or contact processing.</p>
 
     <h2>Data we do not collect</h2>
     <ul>
-      <li>We do not upload your photos, videos, or any information derived from them.</li>
-      <li>We do not collect personal information, face data, location data, device identifiers, or usage data. No data is collected (“Data Not Collected”).</li>
-      <li>We do not require or create user accounts.</li>
-      <li>We do not use third-party analytics, advertising, crash-reporting, or tracking SDKs.</li>
-      <li>We do not track you across apps or websites, and we do not sell or share personal information.</li>
+      <li>We do not collect photos, videos, contacts, face data, location history, or feature prints.</li>
+      <li>We do not use third-party analytics, advertising, or tracking SDKs.</li>
+      <li>We do not sell personal information.</li>
+      <li>We do not create user accounts.</li>
     </ul>
 
     <h2>Photo library access</h2>
-    <p>The app asks for Photo Library permission so it can scan, display, compress, and delete the items you choose. You can grant Full Access or Limited Access (selecting specific photos), and you can change or revoke access at any time in iOS Settings. With Limited Access, the app only sees the photos you selected.</p>
+    <p>The app requests Photo Library access so it can scan, display, compress, and delete items you confirm. You may grant full or limited access. Hidden albums are not included in scans. Favorites can be protected from deletion in Settings. Shared albums are treated as read-only and are excluded from deletion requests.</p>
+    <p>During library scans, Lyntless: Private Cleaner does not download iCloud-only originals. It analyzes the previews already on this iPhone, with no network access. If a preview is missing or too small to judge blur, that photo is left unchecked rather than marked blurry. Network access is used only when you inspect or compress an item that is not fully stored on the device, when you approve downloading iCloud originals to convert Live Photos to stills, or when you tap Download and check for photos that exist only in iCloud. That download happens only after you tap, uses data, and does not keep an extra copy of the photos.</p>
+    <p>Live Photo conversion saves a still on this iPhone, including the edited look when a Live Photo was edited, then moves the original to Recently Deleted only after the still is verified. Motion and sound are removed. If conversion fails or you cancel the delete prompt, the original stays in your library. If you cancel removing the originals, the new still copies remain until you choose to remove them. App Store purchases, and downloading your own photos or videos from iCloud when you view, convert, compress, or ask to download and check them, use Apple’s network. Scanning never uses the network.</p>
+    <p>Never Suggest Again choices, scan settings, and the free-tier deletion counter stay on this iPhone.</p>
 
-    <h2>iCloud Photos</h2>
-    <p>If you use iCloud Photos with “Optimize iPhone Storage,” some photos and videos may be stored only in iCloud. Scanning works with the previews available on your device. If you choose to inspect or compress an item that is not fully stored on your iPhone, iOS may download that item from Apple iCloud to your device. That transfer happens between your device and Apple’s iCloud under Apple’s privacy policy; Private: Photo Cleaner never receives or uploads your media.</p>
+    <h2>Contacts access</h2>
+    <p>The app asks for Contacts access only when you open Duplicate Contacts and tap Scan Contacts. It does not request Contacts at first launch or as part of photo access. Photo cleanup works fully without Contacts access. You may grant full or limited access. With limited access, only the contacts you shared are checked, and the app says so.</p>
+    <p>Duplicate matching requires the same normalised phone number or email and the same full name. The same name alone is never enough. A missing name, or a name that is only part of another name, is shown only as a possible match and is never preselected. If that phone or email also appears on a card with a different name, it is not suggested. Short codes and numbers too short to identify a person are ignored. Linked cards, Exchange cards, and cards whose account cannot be identified are left unchanged. Merging happens only after you confirm how many contacts will be combined and removed. Contacts have no Recently Deleted folder, and changes sync to iCloud or other accounts.</p>
+    <p>iOS does not allow this app to read contact notes, because notes require a special Apple entitlement the app does not have. Notes on removed cards cannot be copied onto the kept card or included in a backup. The app warns you on the group review screen and before a merge.</p>
+    <p>Before any merge, the app writes a backup of every affected contact on this iPhone and checks that the backup can be read back. If that fails, nothing is changed. After the kept card is saved, every merged field is read back before any extra card is removed. If a field is missing, nothing is deleted. Where the account allows it, the kept card is added to groups the removed card belonged to. Backups use complete file protection and are excluded from device backups so contact details are not copied into iCloud or computer backups of this app. You can view, share or save a standard contacts file, restore, or delete those backups. Restoring adds the cards as new contacts and can create duplicates if the originals are still present. Restored cards are not put back into their groups or lists. The shared contacts file does not include notes or group membership. Restoring and exporting backups is always free. Backup files stay on this iPhone unless you choose to share them.</p>
 
     <h2>Purchases</h2>
-    <p>Private Pro Annual is an auto-renewable annual subscription sold through the App Store. All purchases and restores are processed solely by Apple using StoreKit 2. We never see or receive your payment details. The app only reads the subscription entitlement status provided by Apple to unlock Pro features.</p>
+    <p>Lyntless Pro is sold through Apple as an auto-renewable annual subscription or a one-time lifetime purchase. Apple processes payment. Lyntless: Private Cleaner receives only the entitlement status needed to unlock unlimited batch deletions, contact merges, and video compressions. Restore Purchases uses Apple’s StoreKit sync.</p>
 
-    <h2>Information stored on your device</h2>
-    <p>The app keeps a small amount of information locally on your iPhone so it can work, such as your settings, free-tier usage counters, storage-freed totals, and cached analysis results used to speed up later scans. This information stays on your device, is never transmitted, and is removed when you delete the app.</p>
+    <h2>On-device storage</h2>
+    <p>The app stores settings such as similarity sensitivity, the Protect Favorites toggle, and a local deletion counter in UserDefaults. Vision feature prints may be cached on disk so later scans can resume. You can reset this cache in Settings. Exact-duplicate fingerprints and the Review &amp; Delete queue are also saved on this iPhone so a later launch can restore unfinished review. Those files hold photo identifiers and sizes, not the photos themselves, and they are excluded from device backups. A restored queue is checked against the current library before anything can be deleted, and deletion still requires confirmation. Deleted photos and videos normally stay in Recently Deleted for 30 days. If your iCloud storage is over its limit, Apple may remove them right away.</p>
 
-    <h2>Deleting photos and videos</h2>
-    <p>The app never deletes anything without your confirmation, and iOS shows its own system confirmation before items are deleted. Deleted items move to the Recently Deleted album in Apple Photos, where they are kept for 30 days and can be recovered before iOS permanently removes them.</p>
-
-    <h2>Children’s privacy</h2>
-    <p>Private: Photo Cleaner is not directed at children under 13 and does not knowingly collect personal information from anyone, including children.</p>
+    <h2>Children</h2>
+    <p>Lyntless: Private Cleaner is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 
     <h2>Your choices</h2>
-    <p>You can change or revoke Photo Library access in iOS Settings, reset cached analysis data in the app’s settings, or delete the app to remove its locally stored data. Subscriptions can be managed in your Apple Account settings.</p>
-
-    <h2>Changes to this policy</h2>
-    <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+    <p>You can revoke Photo Library or Contacts access in iOS Settings, reset the analysis cache, delete contact backups in the app, or delete the app. Subscription management is available through your Apple ID.</p>
 
     <h2>Contact</h2>
-    <p>Questions about privacy can be sent to Jordan Morris at <a href="mailto:jordanmorr@gmail.com">jordanmorr@gmail.com</a> or through the <a href="../support/">Support</a> page.</p>
-    <footer>
-      <p>Private: Photo Cleaner · Developed by Jordan Morris · <a href="mailto:jordanmorr@gmail.com">jordanmorr@gmail.com</a></p>
-      <p><a href="../">Home</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a></p>
-    </footer>
+    <p>Questions about this policy can be sent through the App Store listing for Lyntless: Private Cleaner or <a href="https://vandamagee.github.io/private-photo-cleaner/support">Support</a>.</p>
+    <p><a href="https://vandamagee.github.io/private-photo-cleaner/terms">Terms of Use</a> · <a href="https://vandamagee.github.io/private-photo-cleaner/support">Support</a></p>
   </main>
 </body>
 </html>
